@@ -1,6 +1,17 @@
-nayanne = 0
-for i in range(10):
-    print("leticia nanica")
+
+nom=input("seu nome")
+cpf=int(input("cpf"))
+age=int(input("sua idade"))
+tefelone=int(input("seu telefone"))
+agenda={
+cpf: {
+    "nome": nom,
+    "idade": age,
+    "telefone": tefelone
+}
+}
+chave=int(input("qual sua chave?"))
+if chave in agenda:
+    print(agenda[chave])
 else:
-    for i in range(10):
-        print("leticia nao nanica")
+    print("insira seu cpf corretamente")
